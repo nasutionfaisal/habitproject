@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180" role="img" aria-label="Daruma">
+  <rect width="180" height="180" fill="#fff"/>
+  <g fill="none" stroke="#111" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M37 92 C35 74 48 63 63 64 C79 65 89 76 88 91 C87 106 76 117 61 116 C47 115 37 106 38 90 L41 84"/>
+    <path d="M54 84 L68 81 L52 92 L71 88 L53 99 L70 96 L58 102"/>
+    <path d="M93 90 C93 74 104 64 119 65 C134 66 145 77 144 92 C143 107 132 116 117 115 C102 114 92 104 94 88 L97 83"/>
+  </g>
+</svg>

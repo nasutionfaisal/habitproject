@@ -1,0 +1,57 @@
+@font-face { font-family: "Geist"; src: url("fonts/geist-latin.woff2") format("woff2"); font-weight: 400 700; font-style: normal; font-display: swap; }
+
+:root {
+  color-scheme: light;
+  --space-3xs: 2px; --space-2xs: 4px; --space-xs: 8px; --space-sm: 12px; --space-md: 16px; --space-lg: 24px; --space-xl: 40px; --space-2xl: 64px; --space-3xl: 96px; --space-4xl: 144px;
+  --text-xs: 0.75rem; --text-sm: 0.875rem; --text-md: 1rem; --text-lg: 1.2rem; --text-xl: 1.44rem; --text-2xl: 1.728rem; --text-3xl: 2.074rem;
+  --text-display-s: 1.44rem; --text-display: 1.728rem; --text-section: 1.2rem; --text-title: 1rem; --text-lead: 1rem;
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1); --ease-in: cubic-bezier(0.7, 0, 0.84, 0); --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --dur-micro: 120ms; --dur-short: 220ms; --dur-long: 420ms;
+  --container: 1440px; --gutter: 64px; --gap-columns: 32px; --section-gap-s: 120px; --section-gap: 144px; --section-gap-l: 176px;
+  --z-base: 1; --z-raised: 10; --z-dropdown: 100; --z-sticky: 200; --z-sticky-nav: 300; --z-modal: 400; --z-toast: 500; --z-tooltip: 600;
+
+  /* four tones and one signal, from the Tucan reference */
+  --color-paper: oklch(95.6% 0.002 100);
+  --color-card: oklch(99.6% 0.001 100);
+  --color-ink: oklch(14.5% 0 0); --color-ink-2: oklch(30% 0 0); --color-muted: oklch(50% 0 0);
+  --color-ghost: oklch(90.5% 0 0);
+  --color-faint: oklch(95.2% 0 0);
+  --color-rule: oklch(90% 0 0);
+  --color-today: oklch(85% 0.17 95);
+  --color-on-ink: var(--color-card);
+  --color-focus: oklch(14.5% 0 0);
+  --color-error: oklch(53% 0.19 27);
+
+  /* habit colours */
+  --habit-ink: var(--color-ink);
+  --habit-coral: oklch(63% 0.19 27);
+  --habit-tangerine: oklch(68% 0.18 50);
+  --habit-amber: oklch(80% 0.16 80);
+  --habit-jade: oklch(60% 0.13 155);
+  --habit-sky: oklch(62% 0.15 250);
+  --habit-on-light: oklch(14.5% 0 0);
+
+  --font-body: "Geist", ui-sans-serif, system-ui, sans-serif; --font-display: var(--font-body);
+  --radius-card: 22px; --radius-tile: 12px; --radius-pill: 999px; --rule-hair: 1px;
+  --shadow-card: 0 12px 32px oklch(20% 0 0 / 0.14);
+  --tracking-display: -0.03em; --display-weight: 600;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-mode]) {
+    color-scheme: dark;
+    --color-paper: oklch(17.5% 0 0);
+    --color-card: oklch(22% 0 0);
+    --color-ink: oklch(97% 0 0); --color-ink-2: oklch(86% 0 0); --color-muted: oklch(70% 0 0);
+    --color-ghost: oklch(36% 0 0);
+    --color-faint: oklch(27% 0 0);
+    --color-rule: oklch(30% 0 0);
+    --color-on-ink: oklch(17.5% 0 0);
+    --color-focus: oklch(97% 0 0);
+    --color-error: oklch(70% 0.15 27);
+    --habit-coral: oklch(68% 0.17 27);
+    --habit-tangerine: oklch(72% 0.16 50);
+    --habit-jade: oklch(68% 0.12 155);
+    --habit-sky: oklch(68% 0.13 250);
+  }
+}
