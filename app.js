@@ -224,9 +224,9 @@ function screenForm(id) {
       <div class="formtop"><a class="textbtn" href="${back}">Cancel</a><h1>${h ? 'Edit habit' : 'New habit'}</h1>
         <button type="submit" class="textbtn textbtn--strong">Save</button></div>
       <div class="card field"><label for="name">Name</label>
-        <input class="input input--big" id="name" name="name" type="text" maxlength="40" autocomplete="off" required aria-required="true" aria-describedby="name-help" placeholder="Read" value="${h ? esc(h.name) : ''}">
+        <input class="input input--big" id="name" name="name" type="text" maxlength="40" autocomplete="off" required aria-required="true" aria-describedby="name-help" value="${h ? esc(h.name) : ''}">
         <p class="help" id="name-help">What you do, in a few words.</p></div>
-      <fieldset class="card field"><legend>Colour</legend><div class="swatches">${swatches}</div></fieldset>
+      <div class="card field"><p class="label" id="colour-label">Colour</p><div class="swatches" role="radiogroup" aria-labelledby="colour-label">${swatches}</div></div>
       <div class="card field"><label for="start">Start date</label>
         <input class="input" id="start" name="start" type="date" required aria-required="true" aria-describedby="start-help" value="${h ? h.start : iso(today())}" max="${iso(today())}">
         <p class="help" id="start-help">The record counts from this day.</p></div>

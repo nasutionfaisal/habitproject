@@ -1,5 +1,5 @@
 // Offline cache for the app shell. Bump VERSION on every deploy so phones pick up the new files.
-const VERSION = 'daruma-1';
+const VERSION = 'daruma-2';
 const FILES = ['./', 'index.html', 'app.css', 'app.js', 'tokens.css', 'base.css', 'icon.svg', 'manifest.webmanifest',
   'fonts/geist-latin.woff2', 'icons/apple-touch-icon.png', 'icons/icon-192.png', 'icons/icon-512.png'];
 
